@@ -1,0 +1,9 @@
+order_id,customer_id,product,category,region,quantity,price,order_date
+1001,C001,Laptop,Electronics,East,1,800,2025-01-10
+1002,C002,Phone,Electronics,West,2,500,2025-01-11
+1003,C003,Desk,Furniture,South,1,300,2025-01-12
+1004,C004,Chair,Furniture,East,4,120,2025-01-13
+1005,C005,Tablet,Electronics,North,3,250,2025-01-14
+1006,C006,Monitor,Electronics,West,2,220,2025-01-15
+1007,C007,Keyboard,Electronics,South,5,45,2025-01-15
+1008,C008,Sofa,Furniture,East,1,900,2025-01-16
