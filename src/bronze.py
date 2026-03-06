@@ -1,10 +1,11 @@
-from pyspark.sql import DataFrame, SparkSession
+from pyspark.sql import SparkSession, DataFrame
 
 
 def load_bronze_data(spark: SparkSession, input_path: str) -> DataFrame:
-    return (
+    df = (
         spark.read
         .option("header", True)
         .option("inferSchema", True)
         .csv(input_path)
     )
+    return df

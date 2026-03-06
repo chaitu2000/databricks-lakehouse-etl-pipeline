@@ -66,9 +66,34 @@ The pipeline writes Bronze, Silver, and Gold datasets into the `output/` folder 
 - Deploy on Databricks with Workflows
 
 ## Demo video
-Record a 45–60 second walkthrough and paste the link here.
+Have to work on it have the working model.
 
-## Resume-ready bullets
+## Overview of the Project
 - Built a PySpark-based ETL pipeline using Bronze, Silver, and Gold architecture to transform raw sales data into analytics-ready datasets.
 - Implemented data validation, schema standardization, and revenue aggregation logic to support reporting and business insights.
 - Designed project structure similar to a Databricks lakehouse workflow using modular ingestion, transformation, and analytics layers.
+
+## Architecture
+
+This project implements the **Medallion Architecture** used in modern data engineering platforms.
+
+- **Bronze Layer** – Raw ingested data
+- **Silver Layer** – Cleaned and validated data
+- **Gold Layer** – Aggregated analytics datasets
+
+![Architecture](docs/architecture.png)
+
+
+## Example Output
+
+![Output](docs/output.png)
+
+## Output Files
+
+The pipeline generates the following output files:
+
+- `output/bronze/bronze.csv`
+- `output/silver/silver.csv`
+- `output/gold/gold.csv`
+
+These represent the Bronze, Silver, and Gold layers of the ETL pipeline.
